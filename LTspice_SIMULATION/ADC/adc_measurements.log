@@ -1,0 +1,15 @@
+LTspice 26.0.2 for MacOS
+Circuit: /Users/tomek/Desktop/PG_RACING/LTspice_SIMULATION/ADC/adc_measurements.net
+Start Time: Tue Oct 27 20:04:32 2026
+solver = Normal
+Maximum thread count: 10
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.025 seconds.
+
+Files loaded:
+/Users/tomek/Desktop/PG_RACING/LTspice_SIMULATION/ADC/adc_measurements.net
+/Users/tomek/Library/Application Support/LTspice/Bottles/ltspice/drive_c/users/crossover/AppData/Local/LTspice/lib/sub/Contrib/Toshiba/DIODE/TBAT54S_enc.lib
+
